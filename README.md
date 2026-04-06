@@ -14,7 +14,7 @@ const aboutMe = {
   location: "Cebu, Philippines",
   education: "Bachelor of Science in Information Technology",
   interests: ["DevOps", "Web Development", "AI/ML", "Open Source", "Networking", "Cybersecurity", "Automation"],
-  currentlyLearning: ["DevOps, .NET", "System Design"],
+  currentlyLearning: ["DevOps", ".NET", "System Design"],
 };
 ```
 
