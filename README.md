@@ -9,8 +9,7 @@
 ```typescript
 const aboutMe = {
   name: "Jeff Sarmago",
-  internship: "Rafi-MFI",
-  role: "DevOps Engineer Intern",
+  role: "Junior DevOps Engineer",
   location: "Cebu, Philippines",
   education: "Bachelor of Science in Information Technology",
   interests: ["DevOps", "Web Development", "AI/ML", "Open Source", "Networking", "Cybersecurity", "Automation"],
