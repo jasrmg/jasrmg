@@ -103,7 +103,7 @@ That pipeline work lives in private Azure Repos. The public projects are below.
 
 One template set covers .NET, Flutter, Next.js, React, and React Native. Docker is opt-in, so a service can be containerized without a forked pipeline. Flutter and .NET tests publish coverage back to Azure DevOps. A function-app restart race that was returning 503s got fixed in the deploy step.
 
-**[Flowtify](https://github.com/jasrmg/Flowtify)** · Lead Developer · 2024 · [live](https://flowtify-ph.vercel.app)
+**[Flowtify](https://github.com/jasrmg/Flowtify)** · Lead Developer · 2025 · [Live](https://flowtify-ph.vercel.app)
 
 Residents file a flood report with a photo and a location. Admins verify the queue before it becomes an alert. Next.js, Firebase, and Cloudinary, deployed on Vercel.
 
