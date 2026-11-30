@@ -6,7 +6,7 @@
 
 Azure Pipelines · Terraform · Cebu, Philippines
 
-[Portfolio](https://jasrmg-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jeff-alain-sarmago-b22752396) · [Email](mailto:your.jasrmg.dev@gmail.com)
+[Portfolio](https://jasrmg-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jeff-sarmago) · [Email](mailto:jasrmg.dev@gmail.com)
 
 </div>
 
@@ -67,13 +67,26 @@ That pipeline work lives in private Azure Repos. The public projects are below.
 
 **Delivery**
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![SonarCloud](https://img.shields.io/badge/SonarCloud-F3702A?style=flat-square&logo=sonarqubecloud&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![SonarCloud](https://img.shields.io/badge/SonarCloud-F3702A?style=flat-square&logo=sonarcloud&logoColor=white)
+
+**Azure and source control**
+
+<table>
+  <tr align="center">
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="40" alt=""/><br/><sub>Azure</sub></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-original.svg" width="40" alt=""/><br/><sub>Azure Pipelines</sub></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/benc-uk/icon-collection/azure-icons/Container-Registries.svg" width="40" alt=""/><br/><sub>Container Registry</sub></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/benc-uk/icon-collection/azure-icons/Function-Apps.svg" width="40" alt=""/><br/><sub>Functions</sub></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/benc-uk/icon-collection/azure-icons/SQL-Database.svg" width="40" alt=""/><br/><sub>SQL Database</sub></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/benc-uk/icon-collection/azure-icons/API-Management-Services.svg" width="40" alt=""/><br/><sub>API Management</sub></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/benc-uk/icon-collection/azure-icons/Key-Vaults.svg" width="40" alt=""/><br/><sub>Key Vault</sub></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" alt=""/><br/><sub>Git</sub></td>
+  </tr>
+</table>
 
 **What those pipelines ship**
 
@@ -84,37 +97,29 @@ That pipeline work lives in private Azure Repos. The public projects are below.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 
-Also in daily use: Azure Pipelines YAML, Azure Container Registry, Azure Functions, Azure SQL, API Management, Key Vault, and Git.
-
 ## Selected work
 
 **Shared pipeline templates** · RAFI Microfinance · 2026
 
 One template set covers .NET, Flutter, Next.js, React, and React Native. Docker is opt-in, so a service can be containerized without a forked pipeline. Flutter and .NET tests publish coverage back to Azure DevOps. A function-app restart race that was returning 503s got fixed in the deploy step.
 
-**[Flowtify](https://github.com/jasrmg/Flowtify)** · lead developer · 2024 · [live](https://flowtify-ph.vercel.app)
+**[Flowtify](https://github.com/jasrmg/Flowtify)** · Lead Developer · 2024 · [live](https://flowtify-ph.vercel.app)
 
 Residents file a flood report with a photo and a location. Admins verify the queue before it becomes an alert. Next.js, Firebase, and Cloudinary, deployed on Vercel.
 
-**SmartPort** · lead developer, capstone · 2025
+**SmartPort** · Lead Developer, Capstone · 2025
 
 Port operations and shipment tracking on Django and MySQL. Reviewers scored functionality 4.26/5, reliability 4.21/5, and operational efficiency 4.24/5.
-
-## Right now
-
-- AZ-104, after AZ-900
-- Quality gates before the deploy stage
-- Pipeline secrets in variable groups and Key Vault
 
 ## Background
 
 BS Information Technology, Cum Laude · Programmer of the Year
-Cebu, Philippines · open to DevOps, cloud, and SRE roles, here or remote
+Cebu, Philippines · open to DevOps, Cloud, SRE, Full-Stack Developer roles, here or remote
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeff-alain-sarmago-b22752396)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeff-sarmago)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white)](https://jasrmg-dev.vercel.app)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:your.jasrmg.dev@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:jasrmg.dev@gmail.com)
 
 </div>
